@@ -1,0 +1,6 @@
+{
+  "greetings": ["hi", "hello", "hey"],
+  "order": ["order", "buy", "purchase"],
+  "help": ["help", "support"],
+  "bye": ["bye", "goodbye"]
+}
